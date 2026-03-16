@@ -1,0 +1,20 @@
+[
+  {
+    "id": "email_001",
+    "from": "orders@freshfields-retail.co.uk",
+    "subject": "PO #FF-2026-0412 - Monthly Restock",
+    "body": "Hi there,\n\nPlease process the following order for our March restock:\n\n- 200 units of SKU BEV-COLA-330 (Cola Classic 330ml)\n- 150 units of SKU BEV-LEMON-330 (Lemonade 330ml)\n- 75 units of SKU BEV-ORANGE-500 (Orange Juice 500ml)\n- 300 units of SKU SNK-CHIPS-150 (Sea Salt Chips 150g)\n\nDelivery to:\nFreshfields Retail Ltd\nUnit 4, Riverside Business Park\nManchester, M1 2AB\nUnited Kingdom\n\nPO Number: FF-2026-0412\nRequested delivery date: March 25, 2026\n\nPayment terms as agreed (Net 30).\n\nThanks,\nSarah Mitchell\nProcurement Manager\nFreshfields Retail Ltd"
+  },
+  {
+    "id": "email_002",
+    "from": "buying@berlinorganic.de",
+    "subject": "New order - urgent",
+    "body": "Hallo,\n\nWe need to place an urgent order please:\n\n50x Organic Green Tea 100g (your ref GT-ORG-100)\n30x Organic Chamomile Tea 50g (CT-ORG-50)\n100x Protein Bar Chocolate 60g (PB-CHOC-60)\n25x Protein Bar Vanilla 60g (PB-VAN-60)\n\nShip to our Berlin warehouse:\nBerlin Organic GmbH\nIndustriestraße 45\n10317 Berlin\nGermany\n\nWe are a new customer - this is our first order.\nVAT ID: DE123456789\n\nPlease confirm availability and send proforma invoice.\n\nBest regards,\nMarkus Weber"
+  },
+  {
+    "id": "email_003",
+    "from": "logistics@supershop.nl",
+    "subject": "Re: March orders",
+    "body": "Hi team,\n\nFollowing up on our call, here are the orders for our 3 locations:\n\nAmsterdam store:\n- Cola Classic 330ml x500\n- Lemonade 330ml x500\n- Orange Juice 500ml x200\n\nRotterdam store:\n- Cola Classic 330ml x300\n- Sea Salt Chips 150g x400\n- Protein Bar Chocolate 60g x200\n\nUtrecht store:\n- Green Tea 100g x100\n- Chamomile Tea 50g x50\n- Protein Bar Vanilla 60g x150\n\nUsual delivery addresses on file. PO: SS-2026-MAR-BATCH\nNet 60 payment as per our contract.\n\nCheers,\nPieter de Jong\nSupershop B.V."
+  }
+]

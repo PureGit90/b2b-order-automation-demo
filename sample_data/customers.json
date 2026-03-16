@@ -1,0 +1,44 @@
+{
+  "customers": [
+    {
+      "id": "CUST-001",
+      "name": "Freshfields Retail Ltd",
+      "email_domain": "freshfields-retail.co.uk",
+      "credit_limit": 25000.00,
+      "outstanding_balance": 4200.00,
+      "payment_terms": "Net 30",
+      "currency": "GBP",
+      "status": "active",
+      "delivery_addresses": [
+        {
+          "label": "Main Warehouse",
+          "address": "Unit 4, Riverside Business Park, Manchester, M1 2AB, United Kingdom"
+        }
+      ]
+    },
+    {
+      "id": "CUST-002",
+      "name": "Supershop B.V.",
+      "email_domain": "supershop.nl",
+      "credit_limit": 50000.00,
+      "outstanding_balance": 32000.00,
+      "payment_terms": "Net 60",
+      "currency": "EUR",
+      "status": "active",
+      "delivery_addresses": [
+        {
+          "label": "Amsterdam",
+          "address": "Keizersgracht 123, 1015 CJ Amsterdam, Netherlands"
+        },
+        {
+          "label": "Rotterdam",
+          "address": "Coolsingel 45, 3012 AA Rotterdam, Netherlands"
+        },
+        {
+          "label": "Utrecht",
+          "address": "Oudegracht 78, 3511 AR Utrecht, Netherlands"
+        }
+      ]
+    }
+  ]
+}

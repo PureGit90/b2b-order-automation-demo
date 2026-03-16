@@ -1,0 +1,12 @@
+{
+  "products": [
+    {"sku": "BEV-COLA-330", "name": "Cola Classic 330ml", "unit_price": 0.85, "stock": 5000, "low_stock_threshold": 500},
+    {"sku": "BEV-LEMON-330", "name": "Lemonade 330ml", "unit_price": 0.90, "stock": 3000, "low_stock_threshold": 400},
+    {"sku": "BEV-ORANGE-500", "name": "Orange Juice 500ml", "unit_price": 1.45, "stock": 1200, "low_stock_threshold": 300},
+    {"sku": "SNK-CHIPS-150", "name": "Sea Salt Chips 150g", "unit_price": 1.20, "stock": 4000, "low_stock_threshold": 500},
+    {"sku": "GT-ORG-100", "name": "Organic Green Tea 100g", "unit_price": 3.50, "stock": 800, "low_stock_threshold": 200},
+    {"sku": "CT-ORG-50", "name": "Organic Chamomile Tea 50g", "unit_price": 2.80, "stock": 45, "low_stock_threshold": 100},
+    {"sku": "PB-CHOC-60", "name": "Protein Bar Chocolate 60g", "unit_price": 1.75, "stock": 2500, "low_stock_threshold": 300},
+    {"sku": "PB-VAN-60", "name": "Protein Bar Vanilla 60g", "unit_price": 1.75, "stock": 1800, "low_stock_threshold": 300}
+  ]
+}
